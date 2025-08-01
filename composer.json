@@ -1,0 +1,20 @@
+{
+    "name": "thisisvafa/kavenagar_services",
+    "description": "A SMS service for Laravel",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Thisisvafa\\KavenagarServices\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Vafa Pourtavakkoli",
+            "email": "vafancy23@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "illuminate/support": "10.x-dev"
+    }
+}
